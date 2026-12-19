@@ -19,6 +19,13 @@ function [a, k] = is_lychrel_number(n, k_max)
 % - k : positive integer scalar, the number of iterations of the search (operations flip / mirror + addition)
 %
 %
+%%% USE EXAMPLE
+%
+% is_lychrel_number(196) % 196 is the 1st lychrel number
+%
+% >> 1
+%
+%
 % DEPENDENCY
 %
 % - Matlab symbolic toolbox required.

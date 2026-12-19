@@ -18,6 +18,17 @@ function lychrels = find_lychrel_numbers(N_max, N_min)
 %              number list.
 %
 %
+%%% USE EXAMPLES
+%
+% find_lychrel_numbers(1000) % list of Lychrel numbers <= 1000
+%
+% >> [196 295 394 493 592 689 691 788 790 879 887 978 986]
+%
+% find_lychrel_numbers(300,100) % list of Lychrel numbers in the range [100; 300]
+%
+% >> [196 295]
+%
+%
 % DEPENDENCY
 %
 % - Matlab symbolic toolbox required.
