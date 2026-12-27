@@ -49,6 +49,8 @@ else % if nargin > 1
 end
 
 
+tic
+
 lychrels = N_min:N_max;
 lychrel_tests = false(1,N_max-N_min+1);
 
@@ -60,6 +62,8 @@ for k = 1:numel(lychrels)
 end
 
 lychrels = lychrels(1,lychrel_tests);
+
+toc;
 
 
 end % find_lychrel_numbers

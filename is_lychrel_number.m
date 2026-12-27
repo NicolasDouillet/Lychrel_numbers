@@ -34,7 +34,8 @@ function [a, k] = is_lychrel_number(n, k_max)
 %%% DEFINITION
 %
 % A Lychrel number n is a positive integer that doesn't form a palindrome
-% number after a finite positive number of the iterations of the recursive operation : 
+% number after a finite positive number of the iterations of the recursive
+% operation : 
 %
 % n = n + mirror(n) % where mirror is a function to reverse the digits of n
 %
@@ -53,7 +54,7 @@ function [a, k] = is_lychrel_number(n, k_max)
 
 if nargin < 2
    
-    k_max = 30;
+    k_max = 50; % k = 24 pour 89, et k = 53 pour 10 677.
     
 end
 
